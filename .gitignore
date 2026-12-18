@@ -1,0 +1,39 @@
+# Generated builds and local test fixtures
+*.exe
+*.zip
+/*.png
+/测试/
+/probe-schema/
+# Never commit account or runtime state
+auth.json*
+prior-*.json
+**/profiles/
+*.sqlite*
+*.jsonl
+*.sha256
+active-slot.txt
+.env*
+
+# Local profile and diagnostic files
+**/.codex/
+*.log
+*.pdb
+*.dmp
+*.db*
+*.json
+*.pem
+*.key
+*.txt
+*.lnk
+*.user
+*.bak
+*.env
+.env.*
+*.bundle
+*.7z
+*.jpg
+*.jpeg
+*.webp
+*.png
+!/docs/meter.png
+!/docs/menu.png
